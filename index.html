@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoda Taher | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#f5f5ef;
+    --surface:#fff;
+    --ink:#17231d;
+    --muted:#778078;
+    --green:#a4c477;
+    --green-dark:#567c3b;
+    --line:#e2e6de;
+    --dark:#17231d;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+
+body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'DM Sans',sans-serif;
+    overflow-x:hidden;
+}
+
+a{text-decoration:none;color:inherit}
+button{font-family:inherit}
+.container{width:88%;max-width:1240px;margin:auto}
+
+.section{
+    padding:75px 0;
+    border-top:1px solid var(--line);
+}
+
+.eyebrow{
+    color:var(--green-dark);
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.section-heading{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:25px;
+    margin:15px 0 30px;
+}
+
+.section-heading h2{
+    font:800 clamp(34px,5vw,58px)/1.08 Manrope,sans-serif;
+    letter-spacing:-2.5px;
+}
+
+.section-heading h2 span{color:var(--green-dark)}
+
+.section-heading p{
+    max-width:370px;
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}
+
+/* NAVIGATION */
+
+.navbar{
+    min-height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid var(--line);
+    position:relative;
+    z-index:20;
+}
+
+.logo{
+    font:800 25px Manrope,sans-serif;
+    letter-spacing:-2px;
+}
+
+.logo span{color:var(--green-dark)}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.nav-links a{
+    font-size:11px;
+    color:var(--muted);
+    transition:.3s;
+}
+
+.nav-links a:hover{color:var(--green-dark)}
+
+.nav-actions{display:flex;align-items:center;gap:12px}
+
+.resume-btn,.primary-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:12px 19px;
+    background:var(--dark);
+    color:white;
+    font-size:11px;
+    font-weight:600;
+    border:1px solid var(--dark);
+    transition:.3s;
+}
+
+.resume-btn:hover,.primary-btn:hover{
+    background:var(--green-dark);
+    border-color:var(--green-dark);
+    transform:translateY(-2px);
+}
+
+.menu-btn{
+    display:none;
+    background:transparent;
+    border:0;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    min-height:570px;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:55px;
+    padding:55px 0 65px;
+}
+
+.hero-status{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:#e8eee0;
+    color:var(--green-dark);
+    padding:9px 13px;
+    font-size:9px;
+    font-weight:700;
+    letter-spacing:1.2px;
+}
+
+.hero-status span{
+    width:7px;
+    height:7px;
+    border-radius:50%;
+    background:#83a95b;
+}
+
+.hero-overline{
+    font-size:10px;
+    color:var(--muted);
+    letter-spacing:2px;
+    margin-top:28px;
+}
+
+.hero h1{
+    font:800 clamp(75px,9vw,120px)/.92 Manrope,sans-serif;
+    letter-spacing:-8px;
+    margin:16px 0 20px;
+}
+
+.hero h1 span{color:var(--green-dark)}
+
+.hero-role{
+    font:700 16px Manrope,sans-serif;
+    margin-bottom:15px;
+}
+
+.hero-description{
+    max-width:510px;
+    font-size:13px;
+    line-height:1.9;
+    color:var(--muted);
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.outline-btn{
+    border:1px solid #bdc8b5;
+    padding:12px 19px;
+    font-size:11px;
+    transition:.3s;
+}
+
+.outline-btn:hover{
+    background:#e8eee0;
+    border-color:var(--green-dark);
+}
+
+.hero-socials{
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap;
+    margin-top:35px;
+}
+
+.hero-socials a{
+    font-size:9px;
+    letter-spacing:1.3px;
+    color:var(--muted);
+    border-bottom:1px solid #c8d0c3;
+    padding-bottom:5px;
+}
+
+.hero-socials a:hover{color:var(--green-dark)}
+
+/* NEW PORTRAIT FRAME */
+
+.hero-visual{
+    height:480px;
+    background:linear-gradient(145deg,#e8eee1,#d6e2cd);
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    border-radius:4px;
+}
+
+.hero-visual::before,
+.hero-visual::after{
+    content:"";
+    position:absolute;
+    border:1px solid #a9bf9c;
+    border-radius:50%;
+    pointer-events:none;
+}
+
+.hero-visual::before{
+    width:390px;
+    height:390px;
+}
+
+.hero-visual::after{
+    width:450px;
+    height:450px;
+    opacity:.5;
+}
+
+.photo-frame{
+    width:min(78%,350px);
+    aspect-ratio:4 / 5;
+    position:relative;
+    z-index:2;
+    overflow:hidden;
+    border-radius:180px 180px 12px 12px;
+    background:#dce6d5;
+    border:7px solid rgba(255,255,255,.85);
+    box-shadow:0 22px 55px rgba(35,60,32,.16);
+}
+
+.photo-frame img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 25%;
+    border-radius:inherit;
+    transition:transform .5s ease;
+}
+
+.photo-frame:hover img{
+    transform:scale(1.025);
+}
+
+.photo-caption{
+    position:absolute;
+    bottom:17px;
+    right:17px;
+    z-index:3;
+    background:white;
+    padding:11px 15px;
+    font-size:9px;
+    letter-spacing:1.3px;
+    box-shadow:0 5px 20px rgba(0,0,0,.06);
+}
+
+/* ABOUT */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    margin-top:25px;
+}
+
+.about-title{
+    font:700 clamp(34px,4.5vw,55px)/1.2 Manrope,sans-serif;
+    letter-spacing:-2px;
+}
+
+.about-title span{color:var(--green-dark)}
+
+.about-content p{
+    font-size:13px;
+    line-height:1.9;
+    color:var(--muted);
+    margin-bottom:13px;
+}
+
+.about-facts{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:13px;
+    margin-top:25px;
+}
+
+.fact{
+    border-top:1px solid var(--line);
+    padding-top:12px;
+}
+
+.fact strong{
+    display:block;
+    font:700 19px Manrope,sans-serif;
+    margin-bottom:4px;
+}
+
+.fact span{font-size:10px;color:var(--muted)}
+
+/* PROJECTS */
+
+.project-filters{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:25px;
+}
+
+.filter-btn{
+    background:transparent;
+    border:1px solid #d9dfd5;
+    color:var(--muted);
+    padding:10px 15px;
+    font-size:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.filter-btn:hover,.filter-btn.active{
+    background:var(--dark);
+    border-color:var(--dark);
+    color:white;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:22px;
+}
+
+.project-card{
+    background:var(--surface);
+    padding:12px;
+    border:1px solid transparent;
+    transition:.35s;
+    animation:cardIn .45s ease both;
+}
+
+@keyframes cardIn{
+    from{opacity:0;transform:translateY(12px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    border-color:#dbe3d5;
+    box-shadow:0 15px 35px #243b1d0c;
+}
+
+.project-cover{
+    height:250px;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.project-cover img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+
+.project-card:hover .project-cover img{transform:scale(1.05)}
+
+.project-cover.no-image{
+    font:800 30px Manrope,sans-serif;
+    letter-spacing:-1px;
+}
+
+.project-cover.no-image span{
+    position:relative;
+    z-index:1;
+    max-width:90%;
+    overflow-wrap:anywhere;
+}
+
+.cover-skin{background:#eadfd5;color:#614c41}
+.cover-huda{background:#e3edda;color:#41653b}
+.cover-harvest{background:#dce9cb;color:#496e35}
+.cover-mind{background:#dfe5f1;color:#3e567c}
+.cover-wa2tak{background:#f1e8cf;color:#826b39}
+.cover-fashion{background:#eadde6;color:#78566c}
+.cover-food{background:#efe2d2;color:#77583c}
+.cover-graphic{background:#e5e0ef;color:#5d507d}
+.cover-love{background:#f0dfe2;color:#98566a}
+.cover-kids{background:#e5e9d4;color:#617c43}
+
+.project-number{
+    position:absolute;
+    top:13px;
+    left:13px;
+    z-index:2;
+    background:rgba(255,255,255,.9);
+    padding:7px 10px;
+    font-size:9px;
+    letter-spacing:1px;
+}
+
+.project-details{padding:19px 7px 8px}
+
+.project-meta{
+    color:var(--green-dark);
+    font-size:9px;
+    letter-spacing:1.2px;
+    font-weight:700;
+    margin-bottom:10px;
+    text-transform:uppercase;
+}
+
+.project-details h3{
+    font:700 19px Manrope,sans-serif;
+    margin-bottom:9px;
+}
+
+.project-details p{
+    font-size:11px;
+    line-height:1.8;
+    color:var(--muted);
+    min-height:43px;
+}
+
+.project-bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:10px;
+    margin-top:17px;
+    border-top:1px solid var(--line);
+    padding-top:13px;
+}
+
+.project-tags{display:flex;gap:6px;flex-wrap:wrap}
+
+.project-tags span{
+    font-size:9px;
+    background:#f0f3ec;
+    padding:6px 8px;
+    color:#71845f;
+}
+
+.view-project{
+    font-size:9px;
+    font-weight:700;
+    white-space:nowrap;
+    border-bottom:1px solid #91a782;
+    padding-bottom:4px;
+    transition:.3s;
+}
+
+.view-project:hover{color:var(--green-dark)}
+
+/* EXPERIENCE */
+
+.experience-list{border-top:1px solid var(--line)}
+
+.experience-item{
+    display:grid;
+    grid-template-columns:130px 1fr;
+    gap:25px;
+    padding:22px 0;
+    border-bottom:1px solid var(--line);
+}
+
+.experience-date{
+    color:var(--green-dark);
+    font-size:11px;
+    padding-top:3px;
+}
+
+.experience-item h3{
+    font:700 16px Manrope,sans-serif;
+    margin-bottom:7px;
+}
+
+.experience-item p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}
+
+.experience-details{
+    display:grid;
+    gap:18px;
+}
+
+/* SKILLS */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+}
+
+.skill-item{
+    padding:17px 0;
+    border-bottom:1px solid var(--line);
+}
+
+.skill-item h3{
+    font-size:10px;
+    color:var(--green-dark);
+    letter-spacing:1.5px;
+    margin-bottom:8px;
+}
+
+.skill-item p{
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}
+
+.education-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:35px;
+}
+
+.education-card{
+    background:white;
+    padding:21px;
+    border-top:3px solid var(--green);
+}
+
+.education-card small{
+    color:var(--green-dark);
+    font-size:9px;
+    letter-spacing:1.3px;
+}
+
+.education-card h3{
+    font:700 15px Manrope,sans-serif;
+    margin:13px 0 7px;
+}
+
+.education-card p{
+    font-size:11px;
+    color:var(--muted);
+    line-height:1.7;
+}
+
+/* CONTACT */
+
+.contact-section{
+    background:var(--dark);
+    color:white;
+    padding:75px 0 25px;
+    margin-top:20px;
+}
+
+.contact-section .eyebrow{color:var(--green)}
+
+.contact-section h2{
+    font:800 clamp(40px,7vw,72px)/1.1 Manrope,sans-serif;
+    letter-spacing:-3px;
+    margin:20px 0;
+}
+
+.contact-section h2 span{color:var(--green)}
+
+.contact-section > .container > p{
+    color:#b5c0b7;
+    font-size:12px;
+    line-height:1.8;
+}
+
+.contact-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:27px;
+}
+
+.contact-links a{
+    border:1px solid #657167;
+    padding:12px 17px;
+    font-size:10px;
+    transition:.3s;
+}
+
+.contact-links a:hover{
+    background:var(--green);
+    border-color:var(--green);
+    color:var(--dark);
+}
+
+.footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    flex-wrap:wrap;
+    border-top:1px solid #425047;
+    margin-top:55px;
+    padding-top:18px;
+    font-size:9px;
+    letter-spacing:1px;
+    color:#aeb9b0;
+}
+
+/* REVEAL */
+
+.reveal{
+    opacity:0;
+    transform:translateY(18px);
+    transition:opacity .65s ease,transform .65s ease;
+}
+
+.reveal.show{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+
+@media(max-width:850px){
+    .container{width:90%}
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:75px;
+        left:0;
+        width:100%;
+        padding:22px;
+        background:white;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:18px;
+        box-shadow:0 15px 35px #00000010;
+    }
+
+    .nav-links.active{display:flex}
+    .menu-btn{display:block}
+
+    .hero{
+        grid-template-columns:1fr;
+        gap:35px;
+        padding:45px 0;
+    }
+
+    .hero h1{font-size:85px;letter-spacing:-6px}
+
+    .hero-visual{
+        height:420px;
+    }
+
+    .photo-frame{
+        width:min(78%,320px);
+    }
+
+    .about-grid,.skills-grid{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .section-heading{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .experience-item{grid-template-columns:95px 1fr}
+    .education-grid{grid-template-columns:1fr}
+}
+
+@media(max-width:560px){
+    .navbar{min-height:68px}
+    .logo{font-size:22px}
+    .resume-btn{padding:10px 12px;font-size:10px}
+
+    .hero h1{font-size:70px}
+
+    .hero-visual{
+        height:370px;
+    }
+
+    .photo-frame{
+        width:min(78%,285px);
+    }
+
+    .projects-grid{grid-template-columns:1fr}
+    .project-cover{height:230px}
+    .project-bottom{align-items:flex-start;flex-direction:column}
+
+    .about-facts{grid-template-columns:repeat(3,1fr)}
+    .fact strong{font-size:15px}
+
+    .section{padding:55px 0}
+    .experience-item{grid-template-columns:1fr;gap:8px}
+    .footer-bottom{flex-direction:column}
+}
+
+@media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{
+        scroll-behavior:auto!important;
+        animation:none!important;
+        transition:none!important;
+    }
+}
+
+@media print{
+    .navbar,.hero-buttons,.contact-section,.project-filters{display:none!important}
+    .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="navbar">
+    <a href="#home" class="logo">HT<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Expertise</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <a class="resume-btn" href="CV.pdf" target="_blank">View Resume ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-status">
+            <span></span>
+            OPEN TO OPPORTUNITIES
+        </div>
+
+        <p class="hero-overline">COMPUTER SCIENCE STUDENT · CREATIVE PROFESSIONAL</p>
+
+        <h1>Hoda<br><span>Taher</span></h1>
+
+        <h2 class="hero-role">UI/UX Designer | Front-End Developer</h2>
+
+        <p class="hero-description">
+            A multidisciplinary creative professional with an academic
+            background in Computer Science and Information Technology.
+            Focused on designing intuitive digital products, developing
+            user-centered experiences, and exploring innovative
+            technology solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">Explore Portfolio ↗</a>
+            <a href="CV.pdf" target="_blank" class="outline-btn">View Professional Resume</a>
+        </div>
+
+        <div class="hero-socials">
+            <a href="https://www.behance.net/hodataher" target="_blank" rel="noopener">BEHANCE ↗</a>
+            <a href="https://www.linkedin.com/in/hoda-taher-b66891354/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+            <a href="mailto:hodataher20005@gmail.com">EMAIL ↗</a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+        <div class="photo-frame">
+            <img src="Hoda.jpeg" alt="Hoda Taher - Professional Portrait">
+        </div>
+        <div class="photo-caption">CREATIVE MIND · DIGITAL THINKER</div>
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section reveal" id="about">
+
+    <p class="eyebrow">About me</p>
+
+    <div class="about-grid">
+
+        <h2 class="about-title">
+            A thoughtful approach to
+            <span>design and technology</span>
+        </h2>
+
+        <div class="about-content">
+
+            <p>
+                I am Hoda Taher, a third-year Computer Science student
+                at the Faculty of Computers and Information,
+                Mansoura University.
+            </p>
+
+            <p>
+                My professional interests include UI/UX Design,
+                Front-End Development, Artificial Intelligence,
+                and Graphic Design. I am particularly interested
+                in understanding user needs and translating them
+                into effective digital solutions.
+            </p>
+
+            <p>
+                Through academic projects, collaborative work,
+                and continuous learning, I aim to combine
+                technical knowledge with creativity,
+                attention to detail, and a user-centered mindset.
+            </p>
+
+            <div class="about-facts">
+                <div class="fact">
+                    <strong>03</strong>
+                    <span>Academic Year</span>
+                </div>
+
+                <div class="fact">
+                    <strong>Excellent</strong>
+                    <span>Academic Grade</span>
+                </div>
+
+                <div class="fact">
+                    <strong>Egypt</strong>
+                    <span>Location</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="section reveal" id="projects">
+
+    <p class="eyebrow">My Projects</p>
+
+    <div class="section-heading">
+        <h2>Projects &<br><span>Case Studies</span></h2>
+    </div>
+
+    <div class="project-filters" id="projectFilters">
+        <button class="filter-btn active" data-filter="All">All Projects</button>
+        <button class="filter-btn" data-filter="UI/UX">UI/UX Design</button>
+        <button class="filter-btn" data-filter="AI">Artificial Intelligence</button>
+        <button class="filter-btn" data-filter="Front-End">Front-End</button>
+        <button class="filter-btn" data-filter="Graphic Design">Graphic Design</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid"></div>
+
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="section reveal" id="experience">
+
+    <p class="eyebrow">My Journey</p>
+
+    <div class="section-heading">
+        <h2>Experience &<br><span>Engagement</span></h2>
+    </div>
+
+    <div class="experience-list">
+
+        <article class="experience-item">
+            <div class="experience-date">2024–2026</div>
+
+            <div class="experience-details">
+
+                <div>
+                    <h3>UI/UX Designer — Technical Gates</h3>
+                    <p>
+                        Contributed to the design of the Beauty Skin Care
+                        application, focusing on user experience,
+                        interface design, and product structure.
+                        Recognized as a Top Member within Team CIS and 1st Place.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>UI/UX Designer — Cat Reload</h3>
+                    <p>
+                        Contributed to the design of the الهدي, focusing on user experience,
+                        interface design, and product structure.
+                        Recognized as a Top Member within Team Cat.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>UI/UX Designer — Team MEGA</h3>
+                    <p>
+                        Learned UI/UX Design fundamentals and applied them to practical design projects,
+                        Developed skills in user research, wireframing, prototyping, and interface design,
+                        Collaborated with a team and gained hands-on experience in the design process.
+                    </p>
+                </div>
+
+            </div>
+        </article>
+
+        <article class="experience-item">
+            <div class="experience-date">2026</div>
+            <div>
+                <h3>Social Media Content Creator, Graphic Designer & Video Editor</h3>
+                <p>
+                    With Growfet Company
+                    I Developed creative digital content and visual
+                    communication materials, combining graphic design,
+                    content writing, and video editing.
+                </p>
+            </div>
+        </article>
+
+        <article class="experience-item">
+            <div class="experience-date">2025</div>
+            <div>
+                <h3>Volunteer — Creativa Mansoura</h3>
+                <p>
+                    Participated in creative and community activities
+                    involving graphic design, content writing,
+                    and photography.
+                </p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="section reveal" id="skills">
+
+    <p class="eyebrow">What I do</p>
+
+    <div class="section-heading">
+        <h2>Skills &<br><span>Expertise</span></h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div>
+
+            <div class="skill-item">
+                <h3>UI/UX & PRODUCT DESIGN</h3>
+                <p>
+                    User Interface Design · User Experience Design ·
+                    Figma · Wireframing · Prototyping · UX Principles
+                </p>
+            </div>
+
+            <div class="skill-item">
+                <h3>FRONT-END DEVELOPMENT</h3>
+                <p>
+                    HTML5 · CSS · JavaScript · Responsive Design
+                </p>
+            </div>
+
+        </div>
+
+        <div>
+
+            <div class="skill-item">
+                <h3>ARTIFICIAL INTELLIGENCE</h3>
+                <p>
+                    AI Fundamentals · Python · Machine Learning Concepts
+                </p>
+            </div>
+
+            <div class="skill-item">
+                <h3>CREATIVE COMMUNICATION</h3>
+                <p>
+                    Graphic Design · Content Writing · Video Editing ·
+                    Photography · Visual Communication
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="education-grid">
+
+        <div class="education-card">
+            <small>EDUCATION</small>
+            <h3>Mansoura University</h3>
+            <p>Faculty of Computers and Information</p>
+        </div>
+
+        <div class="education-card">
+            <small>ACADEMIC STATUS</small>
+            <h3>Third-Year Student</h3>
+            <p>Academic Grade: Excellent</p>
+        </div>
+
+        <div class="education-card">
+            <small>LANGUAGE</small>
+            <h3>English</h3>
+            <p>Very Good</p>
+        </div>
+
+    </div>
+
+</section>
+
+</div>
+
+<!-- CONTACT -->
+
+<footer class="contact-section" id="contact">
+
+    <div class="container">
+
+        <p class="eyebrow">Get in touch</p>
+
+        <h2>Let's discuss<br><span>your next idea</span></h2>
+
+        <p>
+            For professional opportunities, collaborations,
+            or project inquiries, feel free to get in touch.
+        </p>
+
+        <div class="contact-links">
+
+            <a href="mailto:hodataher20005@gmail.com">Email Me ↗</a>
+
+            <a href="https://www.linkedin.com/in/hoda-taher-b66891354/" target="_blank" rel="noopener">
+                LinkedIn ↗
+            </a>
+
+            <a href="https://www.behance.net/hodataher" target="_blank" rel="noopener">
+                Behance ↗
+            </a>
+
+            <a href="CV.pdf" target="_blank">View Resume ↗</a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Hoda Taher</span>
+            <span>DESIGNED WITH PURPOSE.</span>
+            <span>MANSOURA, EGYPT</span>
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+/* PROJECT DATABASE */
+
+const projects = [
+
+    {
+        title:"Beauty Skin Care",
+        categories:["UI/UX"],
+        categoryLabel:"UI/UX Design",
+        description:"A personalized skincare application designed to help users understand their skin, follow tailored routines, and monitor their skincare progress.",
+        tags:["UI/UX","Figma","Product Design"],
+        cover:"cover-skin",
+        image:"",
+        url:"https://lnkd.in/p/eTFzw7Aj"
+    },
+
+    {
+        title:"Al-Huda",
+        categories:["UI/UX"],
+        categoryLabel:"UI/UX Design",
+        description:"An Arabic-first Islamic application concept focused on Quran, prayer times, and mosque-related digital experiences.",
+        tags:["UI/UX","Arabic Design","Mobile App"],
+        cover:"cover-huda",
+        image:"",
+        url:"https://lnkd.in/p/enucPyen"
+    },
+
+    {
+        title:"Mahsooly — Farmer Assistance",
+        categories:["UI/UX","AI"],
+        categoryLabel:"UI/UX · AI",
+        description:"An agricultural assistance concept combining plant scanning, disease identification, and intelligent care recommendations.",
+        tags:["UI/UX","Agriculture","Web"],
+        cover:"cover-harvest",
+        image:"",
+        url:""
+    },
+
+    {
+        title:"Mind Link AI",
+        categories:["AI"],
+        categoryLabel:"Artificial Intelligence",
+        description:"An adaptive learning platform concept designed to support kindergarten education through personalized learning experiences.",
+        tags:["AI","EdTech","Machine Learning"],
+        cover:"cover-mind",
+        image:"",
+        url:"https://lnkd.in/p/eh-dFp67"
+    },
+
+    {
+        title:"LOVE UNLOCKED",
+        categories:["UI/UX"],
+        categoryLabel:"UI/UX Design",
+        description:"A romantic digital experience designed with a focus on emotional storytelling, elegant visuals, and intuitive interactions, creating a unique and engaging user journey.",
+        tags:["UI/UX","UX Research","Mobile App","Web"],
+        cover:"cover-love",
+        image:"",
+        url:"https://lnkd.in/p/egfUgPFj"
+    },
+
+    {
+        title:"شياكتك",
+        categories:["Front-End"],
+        categoryLabel:"Front-End Development",
+        description:"A fashion e-commerce experience featuring clothing, shoes, watches, accessories, and other shopping categories.",
+        tags:["Front-End","E-commerce","Visual Studio"],
+        cover:"cover-fashion",
+        image:"",
+        url:"https://lnkd.in/p/e9JAaUfs"
+    },
+
+    {
+        title:"Fresheat",
+        categories:["Front-End"],
+        categoryLabel:"Front-End Development",
+        description:"Designed and developed a modern restaurant website that delivers an attractive and smooth browsing experience.",
+        tags:["Front-End","E-commerce","Visual Studio"],
+        cover:"cover-food",
+        image:"",
+        url:"https://lnkd.in/p/eiuxPTDE"
+    },
+
+    {
+        title:"My Graphic",
+        categories:["Graphic Design"],
+        categoryLabel:"Graphic Design",
+        description:"My visual artwork reflects my imagination, creativity, and passion for exploring colors, compositions, and unique ideas through graphic design.",
+        tags:["Graphic Design"],
+        cover:"cover-graphic",
+        image:"",
+        url:"https://lnkd.in/p/e6P8qbEu"
+    },
+
+    {
+        title:"OrganicBrew",
+        categories:["Front-End","UI/UX"],
+        categoryLabel:"Front-End · UI/UX · Video Editing",
+        description:"A coffee shop project combining UI/UX design and front-end development, focused on creating an attractive, user-friendly interface and bringing the design to life using HTML, CSS, and JavaScript.",
+        tags:["Front-End","UI/UX","Visual Studio","Figma","Canva"],
+        cover:"cover-food",
+        image:"",
+        url:"https://lnkd.in/p/eFPxWGPv"
+    },
+
+    {
+        title:"PlayLandKids",
+        categories:["Front-End"],
+        categoryLabel:"Front-End Development",
+        description:"A fun and engaging kids' platform designed to provide children with an enjoyable and interactive experience through a colorful, playful, and user-friendly interface.",
+        tags:["Front-End","Visual Studio"],
+        cover:"cover-kids",
+        image:"",
+        url:"https://lnkd.in/p/e3JUKqGj"
+    },
+
+    {
+        title:"LOVE UNLOCKED",
+        categories:["Front-End"],
+        categoryLabel:"Front-End Development",
+        description:"A romantic and interactive web experience built to celebrate love through creative animations, elegant visuals, and engaging interactions, combining HTML, CSS, and JavaScript to bring the design to life.",
+        tags:["Front-End","HTML","CSS","JavaScript"],
+        cover:"cover-love",
+        image:"",
+        url:"https://lnkd.in/p/eNpUiVvY"
+    }
+
+];
+
+/* DISPLAY PROJECTS */
+
+const projectsGrid = document.getElementById("projectsGrid");
+
+function displayProjects(category="All"){
+
+    projectsGrid.innerHTML="";
+
+    const filteredProjects = category==="All"
+        ? projects
+        : projects.filter(project=>project.categories.includes(category));
+
+    filteredProjects.forEach((project,index)=>{
+
+        const card=document.createElement("article");
+        card.className="project-card";
+
+        const coverContent=project.image
+            ? `<img src="${project.image}" alt="${project.title} project preview" loading="lazy">`
+            : `<span>${project.title}</span>`;
+
+        const projectLink=project.url
+            ? `<a class="view-project" href="${project.url}" target="_blank" rel="noopener noreferrer">VIEW PROJECT ↗</a>`
+            : `<span class="view-project">COMING SOON</span>`;
+
+        card.innerHTML=`
+            <div class="project-cover ${project.image ? "" : "no-image "+project.cover}">
+                ${coverContent}
+                <span class="project-number">PROJECT ${String(index+1).padStart(2,"0")}</span>
+            </div>
+
+            <div class="project-details">
+                <div class="project-meta">${project.categoryLabel} / SELECTED WORK</div>
+
+                <h3>${project.title}</h3>
+
+                <p>${project.description}</p>
+
+                <div class="project-bottom">
+                    <div class="project-tags">
+                        ${project.tags.map(tag=>`<span>${tag}</span>`).join("")}
+                    </div>
+                    ${projectLink}
+                </div>
+            </div>
+        `;
+
+        projectsGrid.appendChild(card);
+
+    });
+
+}
+
+displayProjects();
+
+/* PROJECT FILTERS */
+
+document.querySelectorAll(".filter-btn").forEach(button=>{
+
+    button.addEventListener("click",function(){
+
+        document.querySelectorAll(".filter-btn").forEach(btn=>{
+            btn.classList.remove("active");
+        });
+
+        this.classList.add("active");
+
+        displayProjects(this.dataset.filter);
+
+    });
+
+});
+
+/* MOBILE NAVIGATION */
+
+const menuBtn=document.getElementById("menuBtn");
+const navLinks=document.getElementById("navLinks");
+
+menuBtn.addEventListener("click",()=>{
+    navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+    link.addEventListener("click",()=>{
+        navLinks.classList.remove("active");
+    });
+});
+
+/* SCROLL REVEAL */
+
+const observer=new IntersectionObserver(entries=>{
+
+    entries.forEach(entry=>{
+
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+
+    });
+
+},{threshold:.08});
+
+document.querySelectorAll(".reveal").forEach(section=>{
+    observer.observe(section);
+});
+
+</script>
+
+</body>
+</html>
